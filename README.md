@@ -1,10 +1,29 @@
-﻿# Shelby's websites
+# Shelby's website
 
-This private repository contains two independent static sites:
+Next.js (App Router) site with three pages:
 
-- `portfolio/` includes the portfolio and media kit (`media-kit.html`).
-- `rate-card/` contains the separate creator rate card and its PDF exports.
+| Route        | Page                                                           |
+| ------------ | -------------------------------------------------------------- |
+| `/`          | Portfolio                                                      |
+| `/media-kit` | Creator media kit                                              |
+| `/rate-card` | Creator rate card: `noindex`, and not linked from other pages  |
 
-Open either `index.html` through a local web server. The portfolio portrait effect needs HTTP rather than a file URL. The rate card PDF downloads are generated snapshots and should be regenerated after rates or styling change.
+## Development
 
-The rate card is intended to remain separate from the portfolio and media kit. Do not publish it or change site access without Shelby's instruction.
+```sh
+npm install
+npm run dev
+npm run typecheck
+npm run build
+```
+
+## Updating content
+
+Most content lives in `src/data/`: `experience.ts`, `projects.ts`, `creative-work.ts`,
+`media-kit.ts` (metrics, posts and snapshot dates) and `rate-card.ts`. Images are in
+`public/images/`.
+
+The PDFs in `public/rate-card/` are static exports. Regenerate them when rates or styling change.
+
+Each page has its own root layout (`src/app/(portfolio)`, `(media-kit)`, `(rate-card)`) because
+their global stylesheets define conflicting rules. Keep them separate.
