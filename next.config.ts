@@ -1,19 +1,15 @@
 import type { NextConfig } from "next";
 
+const MEDIA_KIT_URL = "https://sheebaverse.media";
+
 const nextConfig: NextConfig = {
-  async headers() {
-    // The rate card is reachable by direct link only; this also covers its PDFs.
-    return [
-      {
-        source: "/rate-card/:path*",
-        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }],
-      },
-    ];
-  },
+  // The media kit and rate card moved to their own site.
   async redirects() {
     return [
       { source: "/index.html", destination: "/", permanent: true },
-      { source: "/media-kit.html", destination: "/media-kit", permanent: true },
+      { source: "/media-kit", destination: MEDIA_KIT_URL, permanent: true },
+      { source: "/media-kit.html", destination: MEDIA_KIT_URL, permanent: true },
+      { source: "/rate-card/:path*", destination: `${MEDIA_KIT_URL}/rate-card/:path*`, permanent: true },
     ];
   },
 };

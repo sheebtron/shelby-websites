@@ -1,12 +1,8 @@
-# Shelby's website
+# Shelby's portfolio
 
-Next.js (App Router) site with three pages:
-
-| Route        | Page                                                           |
-| ------------ | -------------------------------------------------------------- |
-| `/`          | Portfolio                                                      |
-| `/media-kit` | Creator media kit                                              |
-| `/rate-card` | Creator rate card: `noindex`, and not linked from other pages  |
+Next.js (App Router) site, live at [shelby.work](https://shelby.work). The media kit and rate
+card are a separate project at [sheebaverse.media](https://sheebaverse.media); their old URLs
+redirect there.
 
 ## Development
 
@@ -17,13 +13,5 @@ npm run typecheck
 npm run build
 ```
 
-## Updating content
-
-Most content lives in `src/data/`: `experience.ts`, `projects.ts`, `creative-work.ts`,
-`media-kit.ts` (metrics, posts and snapshot dates) and `rate-card.ts`. Images are in
-`public/images/`.
-
-The PDFs in `public/rate-card/` are static exports. Regenerate them when rates or styling change.
-
-Each page has its own root layout (`src/app/(portfolio)`, `(media-kit)`, `(rate-card)`) because
-their global stylesheets define conflicting rules. Keep them separate.
+Most content lives in `src/data/`: `experience.ts`, `projects.ts` and `creative-work.ts`. Images
+are in `public/images/`. Deploy with `vercel deploy --prod`.

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ExternalLink } from "@/components/external-link";
 
 export function SiteNav() {
@@ -10,7 +9,7 @@ export function SiteNav() {
             Shelby Schweitzer
           </a>
           <nav className="nav-links" aria-label="Primary">
-            <Link href="/media-kit">Media Kit</Link>
+            <a href="https://sheebaverse.media">Media Kit</a>
           </nav>
         </div>
 
