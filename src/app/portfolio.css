@@ -346,10 +346,19 @@ a {
 /* Experience Tabs */
 .exp-layout {
   display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: 32px;
+  grid-template-columns: 180px minmax(0, 1fr) minmax(200px, 240px);
+  gap: 24px;
   align-items: start;
 }
+
+.experience-stats {
+  padding: 16px;
+  gap: 10px;
+}
+
+.experience-stats .stat-row { padding-bottom: 8px; }
+.experience-stats .stat-num { font-size: 1.15rem; }
+.experience-stats .stat-desc { font-size: 0.8rem; }
 
 .exp-tabs {
   display: flex;
@@ -1009,7 +1018,7 @@ a {
 }
 .about-visuals {
   display: grid;
-  grid-template-rows: minmax(240px, 1fr) auto;
+  grid-template-rows: minmax(240px, 1fr);
   gap: 16px;
   min-width: 0;
 }
@@ -1030,7 +1039,7 @@ a {
 }
 @media (max-width: 900px) {
   .about-visuals {
-    grid-template-rows: auto auto;
+    grid-template-rows: auto;
   }
   .about-photo {
     height: auto;

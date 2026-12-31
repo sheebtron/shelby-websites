@@ -2,24 +2,6 @@ import Image from "next/image";
 import { ExternalLink } from "@/components/external-link";
 import { SectionHeader } from "./section-header";
 
-const tools = [
-  "Sprinklr, Sprout Social & social listening",
-  "Discord, Steam Community & creator platforms",
-  "Facebook Ads & Google Analytics",
-  "Claude Code, Cursor & AI workflows",
-  "GitHub, HTML, CSS & Java",
-  "Jira, Notion, Asana & Confluence",
-  "Power BI, SQL Server & Excel",
-  "Adobe Creative Suite, Canva & CapCut",
-];
-
-const stats = [
-  ["80–100M+", "Monthly reach across Meta Quest, Ray-Ban Meta & Horizon"],
-  ["500K+", "Discord community scale led at DraftKings"],
-  ["1M+", "TikTok followers grown at Artie"],
-  ["450K–600K+", "Global player communities built at Everreach & Upland"],
-];
-
 export function About() {
   return (
     <section id="about" className="content-section">
@@ -28,43 +10,14 @@ export function About() {
       <div className="about-grid">
         <div className="about-text">
           <p>
-            I currently lead <strong>technical creator community management</strong> for{" "}
-            <strong>Meta Horizon</strong>, where I design workflows for creator, community and
-            marketing programs with a focus on <strong>GTM strategy and GTM engineering</strong>. As
-            a freelancer, I run growth and paid media for <strong>Nitrate Games</strong>, and
-            part-time at <strong>ModSquad</strong> I oversee community programs for{" "}
-            <strong>Plan B One-Step</strong> and <strong>DFW Airport</strong>.
+            I currently work at <ExternalLink href="https://www.meta.com/">Meta</ExternalLink> as a Technical Community Manager in Generative AI, where I support developers, build workflows, and help create games and interactive experiences. I also lead marketing initiatives at <ExternalLink href="https://www.nitrategames.com/">Nitrate Games</ExternalLink> and oversee community programs for <ExternalLink href="https://www.planbonestep.com/">Plan B One-Step</ExternalLink> and <ExternalLink href="https://www.dfwairport.com/">DFW Airport</ExternalLink> through <ExternalLink href="https://modsquad.com/">ModSquad</ExternalLink>.
           </p>
           <p>
-            Previously, I led brand and social marketing for{" "}
-            <strong>Meta Quest, Ray-Ban Meta and Horizon</strong>, managed a{" "}
-            <strong>500K+ Discord community at DraftKings</strong> and built communities and launch
-            programs across gaming and technology. Before tech, I served in{" "}
-            <strong>USAF Project Management &amp; Intelligence from 2015 to 2021</strong>. I check{" "}
-            <ExternalLink href="https://www.linkedin.com/in/shelby-schweitzer-43512a213/">
-              LinkedIn
-            </ExternalLink>{" "}
-            regularly and reply to messages that catch my interest.
+            Previously, I served in the United States Air Force. My academic background is in psychology and neuroscience, and I'm fascinated by the intersection of artificial intelligence, cognitive science and human behavior.
           </p>
           <p>
-            Oh, and I love building video games and other things by night. My background is rooted
-            in marketing, but I'm also technical: I code, work closely with developers and build
-            with AI. I study human behavior and use what I learn to shape the communities,
-            campaigns, products and workflows I build. I'm always experimenting, learning and
-            finding new things to make.
+            Outside of work, I'm developing two indie games, slowly getting my own game studio off the ground and tinkering with other business ideas. I make art, play video games, ride horses, spend time with all my pets and recently started creating tech content (77K+ combined followers and counting).
           </p>
-          <p>
-            I hold bachelor's degrees in <strong>Psychological and Brain Sciences</strong> and{" "}
-            <strong>Neuroscience</strong> and master's degrees in{" "}
-            <strong>Positive Psychology</strong> and{" "}
-            <strong>Language &amp; Auditory Neuroscience</strong>.
-          </p>
-          <p className="tech-intro">Core tools &amp; platforms:</p>
-          <ul className="tech-list">
-            {tools.map((tool) => (
-              <li key={tool}>{tool}</li>
-            ))}
-          </ul>
         </div>
 
         <div className="about-visuals">
@@ -76,18 +29,6 @@ export function About() {
             height={1628}
             sizes="(max-width: 800px) 100vw, 400px"
           />
-          <aside className="about-card">
-            {stats.map(([value, label]) => (
-              <div className="stat-row" key={value}>
-                <span className="stat-num">{value}</span>
-                <span className="stat-desc">{label}</span>
-              </div>
-            ))}
-            <div className="availability-note">
-              <span className="dot-live" />
-              Open to Remote Full-Time, Part-Time &amp; Contract · US Citizen · All Timezones
-            </div>
-          </aside>
         </div>
       </div>
     </section>
